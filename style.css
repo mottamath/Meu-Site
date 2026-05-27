@@ -1,0 +1,68 @@
+/* CSS RESET*/
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Courier New', Courier, monospace, sans-serif;
+    line-height: 2.0;
+    color: black;
+    background-color: white;
+}
+
+/*HEADER*/
+header {
+    padding: 25px;
+    background: radial-gradient(#D0D5D9, #1B2A36);
+    color: #F5F6F8;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-top: 10px;
+}
+
+header p {
+    font-size: 25px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    color: #AA5E3A;
+    font-weight: 900;
+}
+
+header nav ul li {
+    display: inline;
+    margin-right: 30px;
+}
+
+header nav ul li a {
+    color: #F5F6F8;
+    text-decoration-line: none;
+    font-weight: 600;
+}
+
+header nav ul li a:hover {
+    color: #AA5E3A;
+}
+
+/*SEÇÃO*/
+section {
+    padding: 20px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    border-radius: 20px;
+    border: 0.5px solid black;
+}
+
+section h2 {
+    margin-bottom: 15px;
+    font-size: 25px;
+}
+
+/*FOOTER*/
+footer {
+    color: #1B2A36;
+    text-align: end;
+}
